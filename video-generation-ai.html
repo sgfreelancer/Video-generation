@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Video Promotion | Smart Marketing</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* HERO SECTION */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0,255,255,0.25), transparent 60%);
+  top: -150px;
+  left: -150px;
+  animation: float 8s infinite alternate;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(0,153,255,0.25), transparent 60%);
+  bottom: -150px;
+  right: -150px;
+  animation: float 10s infinite alternate-reverse;
+}
+
+@keyframes float {
+  from { transform: translateY(0); }
+  to { transform: translateY(30px); }
+}
+
+.hero-content {
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  z-index: 1;
+}
+
+/* TEXT */
+.hero-text h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+.hero-text h1 span {
+  color: #00eaff;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  background: linear-gradient(90deg, #00eaff, #0072ff);
+  color: #000;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0,234,255,0.4);
+}
+
+/* VIDEO CARD */
+.video-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 20px;
+  padding: 15px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+.video-card video {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* FEATURES */
+.features {
+  padding: 80px 40px;
+  background: #081821;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.feature {
+  background: rgba(255,255,255,0.06);
+  padding: 30px;
+  border-radius: 18px;
+  transition: transform 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-8px);
+}
+
+.feature h3 {
+  margin-bottom: 10px;
+  color: #00eaff;
+}
+
+/* FOOTER */
+footer {
+  padding: 30px;
+  text-align: center;
+  background: #050d12;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>AI-Powered <span>Video Promotion</span><br>That Converts</h1>
+      <p>
+        Boost engagement, automate storytelling, and promote your brand using
+        intelligent AI-driven video marketing solutions.
+      </p>
+      <a href="#video" class="cta-btn">Watch AI Demo</a>
+    </div>
+
+    <div class="video-card" id="video">
+      <!-- Replace video.mp4 with your own -->
+      <video autoplay muted loop playsinline>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <h2>Why Use AI for Video Promotion?</h2>
+
+  <div class="feature-grid">
+    <div class="feature">
+      <h3>🎯 Smart Targeting</h3>
+      <p>AI analyzes audience behavior and delivers videos that convert.</p>
+    </div>
+
+    <div class="feature">
+      <h3>⚡ Faster Production</h3>
+      <p>Create high-quality promotional videos in minutes, not weeks.</p>
+    </div>
+
+    <div class="feature">
+      <h3>📈 Higher ROI</h3>
+      <p>Data-driven storytelling improves watch time and sales.</p>
+    </div>
+
+    <div class="feature">
+      <h3>🤖 Automation</h3>
+      <p>Automate captions, scripts, and edits with AI intelligence.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 AI Video Promotion. All Rights Reserved.
+</footer>
+
+<script>
+/* Simple CTA Scroll Animation */
+document.querySelector('.cta-btn').addEventListener('click', function(e) {
+  e.preventDefault();
+  document.querySelector('#video').scrollIntoView({ behavior: 'smooth' });
+});
+</script>
+
+</body>
+</html>
